@@ -37,10 +37,10 @@ class Octagon:
         return self.side * 8
 
 
-    def grafic(side_length):
-        R = side_length/2 * (4 + 2 * (2)**0.5)**0.5
+    def grafic(self):
+        R = self.side/2 * (4 + 2 * (2)**0.5)**0.5
         angles = np.linspace(0, 2 * math.pi, 9) + math.pi/8
-        r = side_length/2 * (1 + (2)**0.5)
+        r = self.side/2 * (1 + (2)**0.5)
         circle_angles = np.linspace(0, 2 * math.pi, 100)
 
         x = R * np.cos(angles)
@@ -55,4 +55,5 @@ class Octagon:
 
         plt.show()
 
-    grafic(side_length)
+    Octagon(side_length).grafic()
+
